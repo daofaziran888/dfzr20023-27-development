@@ -31,6 +31,7 @@ export async function createEntry(
     method: 'POST',
     body: JSON.stringify({ values }),
   })
+  if (!response.ok) throw new Error(`业务数据登记失败：${response.status}`)
   return await response.json()
 }
 
@@ -38,11 +39,14 @@ export async function runAction(
   key: string,
   id: number,
   action: string,
+  values: Record<string, string> = {},
+  actor?: string,
 ): Promise<ActionResult> {
   const response = await request(`/api/${key}/${id}/actions`, {
     method: 'POST',
-    body: JSON.stringify({ action }),
+    body: JSON.stringify({ action, values, actor }),
   })
+  if (!response.ok) throw new Error(`业务动作执行失败：${response.status}`)
   return await response.json()
 }
 

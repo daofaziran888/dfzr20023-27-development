@@ -627,6 +627,10 @@ SEED_ROWS: dict[str, list[dict[str, Any]]] = {
             "经办人": "陈海生", "所属批次": "HS-20261201-B04", "备注": "作业船只燃油总费用"
         },
     ],
+    "sampling": [],
+    "handover": [],
+    "gate": [],
+    "schedule_todo": [],
     "audit_check": [
         {
             "id": 1, "status": "已确认", "pending": False, "abnormal": False,

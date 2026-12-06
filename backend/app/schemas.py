@@ -29,3 +29,6 @@ class EntryPayload(BaseModel):
 class ActionPayload(BaseModel):
     action: str
     remark: str | None = None
+    # 交接、回收等动作需要带上到场时间、原领单编号、处理人等现场证据。
+    values: dict[str, Any] = Field(default_factory=dict)
+    actor: str | None = None

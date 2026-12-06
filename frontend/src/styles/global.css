@@ -283,3 +283,7 @@ h2 {
     max-height: 90dvh;
   }
 }
+/* 抽检/交班办理辅助 */
+.form-hint { color: var(--muted); font-size: 12px; margin: 0 0 10px; }
+.success-text { color: #175849; }
+.muted-hint { color: var(--muted); font-size: 12px; font-style: normal; }

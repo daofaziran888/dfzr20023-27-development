@@ -18,6 +18,12 @@ from app.services.trace_link import TraceLinkService
 from app.services.patrol import PatrolService
 from app.services.feed_purchase import FeedPurchaseService
 from app.services.quality import QualityService
+from app.services.sampling import (
+    GateService,
+    HandoverService,
+    SamplingService,
+    ScheduleTodoService,
+)
 from app.services.certificate import CertificateService
 from app.services.parent_fish import ParentFishService
 from app.services.cost_calc import CostCalcService
@@ -40,6 +46,10 @@ SERVICES: dict[str, BaseModuleService] = {
     "patrol": PatrolService(),
     "feed_purchase": FeedPurchaseService(),
     "quality": QualityService(),
+    "sampling": SamplingService(),
+    "handover": HandoverService(),
+    "gate": GateService(),
+    "schedule_todo": ScheduleTodoService(),
     "certificate": CertificateService(),
     "parent_fish": ParentFishService(),
     "cost_calc": CostCalcService(),
